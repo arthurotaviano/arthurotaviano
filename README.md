@@ -1,9 +1,11 @@
 # Arthur Otaviano
 **`Front-End Developer`**
 
-Front-End Developer with 10+ years of experience building modern websites and web applications. Specialized in React, Next.js, and TypeScript, with a strong focus on performance, accessibility, maintainable code, and user experience.
+Front-End Developer with 10+ years of experience building modern websites, web applications, and digital products, including 7+ years of professional experience. Specialized in React, Next.js, and TypeScript, with a strong focus on performance, accessibility, maintainable code, and user experience.
 
-Currently pursuing a Postgraduate Certificate in Software Engineering at PUC-Rio while expanding my knowledge of software architecture and engineering best practices.
+With a background in Design, I combine visual thinking and technical expertise to bridge the gap between design and development, creating polished, responsive, and production-ready interfaces.
+
+I'm passionate about web technologies, continuously improving my skills in software engineering, software architecture, and back-end development.
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-0c0a09?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmYWZhZjkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjAgMjF2LTJhNCA0IDAgMCAwLTQtNEg4YTQgNCAwIDAgMC00IDR2MiIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iNyIgcj0iNCIvPjwvc3ZnPg==&labelColor=0c0a09)](https://arthurotaviano.dev/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0a66c2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSIjZmZmZmZmIj48cGF0aCBkPSJNMjAuNSAyaC0xN0EyLjUgMi41IDAgMCAwIDEgNC41djE1QTIuNSAyLjUgMCAwIDAgMy41IDIyaDE3YTIuNSAyLjUgMCAwIDAgMi41LTIuNXYtMTVBMi41IDIuNSAwIDAgMCAyMC41IDJNOCAxOUg1di05aDN6TTYuNSA4LjI1QTEuNzUgMS43NSAwIDEgMSA4LjMgNi41YTEuNzggMS43OCAwIDAgMS0xLjggMS43NXpNMjAgMTloLTN2LTQuNzRjMC0xLjQyLS42LTEuOTMtMS4zOC0xLjkzQTEuNzQgMS43NCAwIDAgMCAxNCAxNC4xOWExIDEgMCAwIDAtLjA5LjQ2VjE5aC0zdi05aDIuOXYxLjNhMy4xMSAzLjExIDAgMCAxIDIuNy0xLjRjMS41NSAwIDMuMzYuODYgMy4zNiAzLjY2eiIvPjwvc3ZnPg==&labelColor=0a66c2)](https://www.linkedin.com/in/arthurotaviano/)
@@ -23,6 +25,6 @@ Currently pursuing a Postgraduate Certificate in Software Engineering at PUC-Rio
 
 ## Currently
 
-- 💼 Web Developer @ MultiRio
-- 🎓 Postgraduate Student in Software Engineering @ PUC-Rio
-- 🌱 Learning software architecture and back-end development
+- 💼 Open to new professional opportunities
+- 💻 Working on freelance projects and exploring new technologies
+- 🌱 Deepening my knowledge of software architecture and back-end development
